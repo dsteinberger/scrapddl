@@ -21,11 +21,11 @@ Attention : il est possible que votre FAI bloque les sites ci-dessous, vous pouv
 
 ## Providers supportés
 
-- https://www.zone-telechargement.cheap/
-- https://www.extreme-down.cheap/
-- https://www.wawacity.cheap/
-- https://www.tirexo.cheap/
-- https://www.annuaire-telechargement.cheap/
+- https://www.zone-telechargement.design/
+- https://www.extreme-down.design/
+- https://www.wawacity.design/
+- https://www.tirexo.design/
+- https://www.annuaire-telechargement.design/
 
 Ces données sont triées dans l'ordre chronologique et les doublons sont évités au possible.
 
